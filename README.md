@@ -22,5 +22,3 @@ If you are curious how I accomplished this, please look the .[pde file](https://
 3. Open the .pde file in Processing and run the sketch
 4. Click the canvas
 <img src="https://i.imgur.com/7H0llMB.gif" width=50%>
-
-Copyright © [Ashleigh Ekari](https://www.ashleighekari.com)
